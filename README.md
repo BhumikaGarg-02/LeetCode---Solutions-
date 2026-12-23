@@ -67,6 +67,7 @@
 | [1927-sum-game](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/1927-sum-game/) | Medium |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/2904-shortest-and-lexicographically-smallest-beautiful-string/) | Medium |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
@@ -191,6 +192,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
@@ -307,6 +309,7 @@
 | [1563-stone-game-v](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/1563-stone-game-v/) | Hard |
 | [1872-stone-game-viii](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/1872-stone-game-viii/) | Hard |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
