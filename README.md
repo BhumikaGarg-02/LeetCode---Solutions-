@@ -222,6 +222,7 @@
 | [0189-rotate-array](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0189-rotate-array/) | Medium |
 | [0231-power-of-two](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0268-missing-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0319-bulb-switcher/) | Medium |
 | [0326-power-of-three](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0326-power-of-three/) | Easy |
 | [0342-power-of-four](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0342-power-of-four/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0445-add-two-numbers-ii/) | Medium |
@@ -598,4 +599,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
