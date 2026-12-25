@@ -177,6 +177,7 @@
 | [0138-copy-list-with-random-pointer](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 | [0141-linked-list-cycle](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0142-linked-list-cycle-ii/) | Medium |
+| [0146-lru-cache](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0146-lru-cache/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0169-majority-element](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0169-majority-element/) | Easy |
 | [0205-isomorphic-strings](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0205-isomorphic-strings/) | Easy |
@@ -480,6 +481,7 @@
 | [0141-linked-list-cycle](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0143-reorder-list](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0143-reorder-list/) | Medium |
+| [0146-lru-cache](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0146-lru-cache/) | Medium |
 | [0148-sort-list](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0148-sort-list/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0203-remove-linked-list-elements](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0203-remove-linked-list-elements/) | Easy |
@@ -563,6 +565,7 @@
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0146-lru-cache](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0146-lru-cache/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0232-implement-queue-using-stacks/) | Easy |
 ## Queue
@@ -603,4 +606,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0319-bulb-switcher/) | Medium |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0146-lru-cache](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0146-lru-cache/) | Medium |
 <!---LeetCode Topics End-->
