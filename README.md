@@ -164,6 +164,7 @@
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 | [3718-smallest-missing-multiple-of-k](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3731-find-missing-elements](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3731-find-missing-elements/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3903-smallest-stable-index-i/) | Easy |
 ## Hash Table
@@ -204,6 +205,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3731-find-missing-elements](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3731-find-missing-elements/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -373,6 +375,7 @@
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3731-find-missing-elements](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3731-find-missing-elements/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -426,6 +429,7 @@
 | [0054-spiral-matrix](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0054-spiral-matrix/) | Medium |
 | [0067-add-binary](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/0067-add-binary/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
