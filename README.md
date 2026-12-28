@@ -168,6 +168,7 @@
 | [3842-toggle-light-bulbs](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3903-smallest-stable-index-i/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -415,6 +416,7 @@
 | [1140-stone-game-ii](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/1140-stone-game-ii/) | Medium |
 | [1872-stone-game-viii](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/1872-stone-game-viii/) | Hard |
 | [3903-smallest-stable-index-i](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3903-smallest-stable-index-i/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/BhumikaGarg-02/LeetCode---Solutions-/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
